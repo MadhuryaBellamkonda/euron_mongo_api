@@ -1,0 +1,4 @@
+mongodb+srv://bellamkondamadhurya:mongodb366565@cluster1.xoyrwwo.mongodb.net/?appName=Cluster1
+
+
+python -m pip install "pymongo[srv]"
